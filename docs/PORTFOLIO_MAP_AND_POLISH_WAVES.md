@@ -23,7 +23,7 @@ This is an initial repository-level triage based on connected GitHub metadata, p
 
 ### `Bboy9090/bluephoenix-native`
 **Product:** ARCWYRE Native / Phoenix Prime Kernel  
-**Status:** active private systems-recovery lane; R9–R11 QEMU validated; R12 active.  
+**Status:** active systems-recovery lane; historical QEMU milestones; current candidate unverified.  
 **Strength:** real evidence ladder, isolated recovery PRs, x86_64 boot and ring-3 proof.  
 **Primary polish:** finish protected userspace, consolidate active architecture docs, remove misleading historical claims, produce a canonical developer entry point, and eventually publish a carefully scoped public technical overview.
 
@@ -157,7 +157,7 @@ Treat as a curated external-tool reference or archive, not an original flagship.
 1. Public profile and shared standard
 2. ARCWYRE R12
 3. PhoenixCore boundary and root-entry cleanup
-4. Phoenix Key verified desktop experience
+4. Phoenix Key read-only desktop experience (physical proof pending)
 5. Soul Codex mobile release evidence
 6. Kai-Jax playable combat vertical slice
 7. Phoenix Creator Studio production packet vertical slice
